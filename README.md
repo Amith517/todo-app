@@ -1,4 +1,4 @@
-# django-todo
+# django-todo app
 A simple todo app built with django using jenkins,docker and git
 
 ![todo App](https://raw.githubusercontent.com/shreys7/django-todo/develop/staticfiles/todoApp.png)
